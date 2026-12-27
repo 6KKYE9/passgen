@@ -4,14 +4,15 @@
 // 真正安全的随机来自 crypto/rand（系统提供的加密级随机数）。本示例带你用它对字符集取随机下标。
 //
 // 用法：
-//   passgen                 # 默认生成 1 条 16 位、含大小写+数字+符号 的密码
-//   passgen -len 24 -count 5
-//   passgen -no-symbols     # 只要字母和数字
-//   passgen -only-digits    # 只要数字（比如验证码）
-//   passgen -no-ambiguous   # 去掉 0O1lI 这类肉眼容易看错的字符
-//   passgen -exclude "@#$"  # 手动排除某些字符（有些系统不接受）
-//   passgen -words 4        # 生成 4 个词拼起来的易记口令
-//   passgen -quiet          # 只打印密码本身，方便管道
+//
+//	passgen                 # 默认生成 1 条 16 位、含大小写+数字+符号 的密码
+//	passgen -len 24 -count 5
+//	passgen -no-symbols     # 只要字母和数字
+//	passgen -only-digits    # 只要数字（比如验证码）
+//	passgen -no-ambiguous   # 去掉 0O1lI 这类肉眼容易看错的字符
+//	passgen -exclude "@#$"  # 手动排除某些字符（有些系统不接受）
+//	passgen -words 4        # 生成 4 个词拼起来的易记口令
+//	passgen -quiet          # 只打印密码本身，方便管道
 package main
 
 import (
